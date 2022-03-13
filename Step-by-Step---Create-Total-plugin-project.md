@@ -24,4 +24,14 @@ Go to Packages, Runtime Packages.
 3. Runtime Packages  add these ` designide;vclx;vcl;vclimg;rtl ` .  
 ![image](https://user-images.githubusercontent.com/76655220/158081159-d9eecf28-8b1e-4e48-8022-309baf6147be.png)
 
+### Debugger
+1. Change target to "All Configurations - Win 32Bit"
+2. Host application = `C:\Program Files (x86)\Embarcadero\Studio\22.0\bin\bds.exe` .  
+3. Parameters = `-np -r SEIEDev`.  
+* np disables welcome screen  
+* -r creates a seperate profile to debug in.  
+![image](https://user-images.githubusercontent.com/76655220/158082907-8d2980e6-db95-4a03-8282-ab7e405351cd.png)
+
+
+
 
