@@ -32,6 +32,18 @@ Go to Packages, Runtime Packages.
 * -r creates a seperate profile to debug in.  
 ![image](https://user-images.githubusercontent.com/76655220/158082907-8d2980e6-db95-4a03-8282-ab7e405351cd.png)
 
+## Create Resources
+Create a subfolder in your project called Resources
+copy in your icon 
+copy in Icon.rc from this project and edit with your icon name
+
+## Edit DPR file
+Add Include and Resoure directives after library
+`{$R 'Icon.res' 'Resources\Icon.rc'}  
+{$I DW.LibSuffixIDE.inc}`  
+![image](https://user-images.githubusercontent.com/76655220/158083006-683d9a70-9a2b-49d8-a256-b7f60631062d.png)
+
+
 
 
 
