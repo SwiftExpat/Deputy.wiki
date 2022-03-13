@@ -43,6 +43,9 @@ Add Include and Resoure directives after library
 {$I DW.LibSuffixIDE.inc}`  
 ![image](https://user-images.githubusercontent.com/76655220/158083006-683d9a70-9a2b-49d8-a256-b7f60631062d.png)
 
+# Add Code to your Unit 
+ Setup is now complete, just add code to your unit file
+
 
 
 
