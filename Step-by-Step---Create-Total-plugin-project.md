@@ -8,13 +8,20 @@ In Delphi, go to File --> New --> DLL
 Save your project.  
 Add a new unit to the project and save.
 
-### Configure Project Options
+## Configure Project Options
+### Compiler
 Open project options and go to Delphi Compiler. 
 1. Change target to "All Configurations - WIN 32bit"
 2. Add a conditional Define for EXPERT.  
 ![image](https://user-images.githubusercontent.com/76655220/158080216-1c4067ca-6ed6-4ee1-85b2-8245c6a9f659.png)
 
 3. Add TOTAL and Kastri to Search Path.  
-![image](https://user-images.githubusercontent.com/76655220/158080246-1f99e212-be35-4d57-82bb-6f07a45f4b4b.png)
+![image](https://user-images.githubusercontent.com/76655220/158080246-1f99e212-be35-4d57-82bb-6f07a45f4b4b.png)  
+### Runtime Packages
+Go to Packages, Runtime Packages.
+1. Change target to "All Configurations - Win 32Bit"
+2. Link with Runtime Packages = true
+3. Runtime Packages  add these ` designide;vclx;vcl;vclimg;rtl ` .  
+![image](https://user-images.githubusercontent.com/76655220/158081159-d9eecf28-8b1e-4e48-8022-309baf6147be.png)
 
 
