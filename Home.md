@@ -1,3 +1,8 @@
-Welcome to the Deputy wiki!
-Building a Total plugin
-Debuging a plugin
+# Welcome to the Deputy wiki!
+Deputy, a Delphi IDE Expert, remediates orphaned processes when developing with Delphi Rad Studio
+
+## Install / Uninstall
+
+## Build your own Expert
+[Build a Total Expert](https://github.com/SwiftExpat/Deputy/wiki/Step-by-Step---Create-Total-plugin-project)
+
